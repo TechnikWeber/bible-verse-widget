@@ -8,6 +8,7 @@
   <img alt="Platform: KDE Plasma | Cinnamon" src="https://img.shields.io/badge/platform-KDE%20Plasma%20%7C%20Cinnamon-blue">
   <img alt="Verses: Deutsch, English, Español" src="https://img.shields.io/badge/verses-Deutsch%20%7C%20English%20%7C%20Espa%C3%B1ol-informational">
   <a href="LICENSE"><img alt="License: GPL-3.0-or-later" src="https://img.shields.io/badge/license-GPL--3.0--or--later-green"></a>
+  <a href="https://discord.gg/M7bQbTjmQw"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 <p>
